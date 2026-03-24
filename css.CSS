@@ -1,0 +1,109 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-image: url("download\ \(6\).jpg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  min-height: 100vh; /* Ajout pour mobile */
+}
+
+/* Container principal responsive */
+/* SUPPRIMEZ l'ancienne règle .gg et mettez ÇA : */
+.gg {
+  position: relative !important;
+  max-width: 90%;
+  margin: 0 auto;
+  padding: clamp(30px, 20vh, 80px) 20px 20px;
+  
+  box-sizing: border-box;
+}
+
+/* Image responsive */
+.gg img {
+  height: 120px;      /* Taille réduite pour mobile */
+  width: 150px;
+  max-width: 40vw;    /* 40% de la largeur viewport */
+     /* Maintient les proportions */
+  display: block;
+  margin: 0 auto;     /* Centrage parfait */
+  border-radius: 27%;
+}
+
+/* Typographie responsive */
+h1 {
+  font-size: clamp(18px, 5vw, 24px); /* S'adapte automatiquement */
+  text-align: center;
+  color: brown;
+  margin: 20px 0;
+}
+
+h2 {
+  font-size: clamp(14px, 4vw, 18px);
+  text-align: center;
+  color: rgb(250, 197, 133);
+  margin: 15px 0;
+}
+
+h3 {
+  font-size: clamp(12px, 3.5vw, 16px);
+  text-align: center;
+  color: rgb(165, 67, 67);
+  margin: 10px 0;
+}
+
+/* Liste responsive */
+ul {
+  text-align: center;       /* Centré au lieu de justify */
+  list-style-position: inside;
+  margin: 20px auto;        /* Centrage automatique */
+  max-width: 80%;
+  font-size: clamp(10px, 3vw, 14px);
+  padding: 0;
+}
+
+p {
+  text-align: center;
+  margin: 15px 0;
+}
+
+a {
+  color: rgb(241, 103, 103);
+  font-size: clamp(10px, 3vw, 14px);
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: brown;
+  width: 60%;              /* Plus large sur mobile */
+  max-width: 300px;
+  margin: 20px auto;
+}
+
+/* Media queries pour petits écrans */
+@media (max-width: 768px) {
+ 
+  
+  .gg img {
+    height: 120px;
+    width: 120px;
+    max-width: 50vw;
+  }
+}
+
+@media (max-width: 480px) {
+  .gg img {
+    height: 100px;
+    width: 100px;
+  }
+  
+  body {
+    background-size: cover; /* Image de fond mieux adaptée */
+    background-position: center top;
+  }
+}
